@@ -1,0 +1,14 @@
+pub(crate) enum ScalarType {
+    U64,
+    U32,
+    U16,
+    U8,
+    I64,
+    I32,
+    I16,
+    I8,
+    F32,
+    F64,
+    STR,
+    BYTES,
+}
