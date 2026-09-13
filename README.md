@@ -19,3 +19,8 @@ Together, the name suggests a path through indexed data: from structured
 documents, through built indexes, to relevant search results. The metallic
 association also provides an indirect reference to Rust, the language in which
 the project is built.
+
+## Getting started
+
+New contributors: see [docs/ONBOARDING.md](docs/ONBOARDING.md) for prerequisites,
+repo layout, architecture overview, and a day-one checklist.
